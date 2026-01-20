@@ -7,9 +7,11 @@ import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.RequestMapping;
 
-@Controller
-@RequestMapping("/view")
-public class QuestionsCMSComponentController extends AbstractCMSAddOnComponentController<QuestionsCMSComponent> {
+import javax.servlet.http.HttpServletRequest;
+
+@Controller("QuestionsCMSComponentController")
+@RequestMapping("/view/QuestionsCMSComponentController")
+public class QuestionsCMSComponentController extends AbstractCMSAddOnComponentController<QuestionsCMSComponentModel> {
 
     private static final String PRODUCT = "product";
     private static final String QUESTIONS = "questions";
